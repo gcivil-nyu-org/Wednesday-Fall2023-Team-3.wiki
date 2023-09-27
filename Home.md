@@ -23,10 +23,10 @@ Users will be able to sign up and manage their user profile. Users can also sear
 * As a user, I want be able to see NYC parks/libraries/museums so that I can be inspired by NYC public places when I don't know where to go.
 * As a user, I want to be able to choose an NYC public place and add it to my event location event information.
 * As a user, I want to be able to update fields for the events
-* As a <user>, I want <to be able to delete an event>
+* As a user, I want to be able to delete an event
 * As a user, I want to be able to navigate and view My Events page
-* As a <user>, I want <to be able to approve a request to allow other users to join the event>
-* As a <user>, I want <to be able to join an existing event and add it to the “My Events” list through sending a request>
+* As a user, I want to be able to join an existing event and add it to the “My Events” list through sending a request
+* As a user, I want to be able to approve a request to allow other users to join the even
 * As a user, I want to be able to filter the NYC public places through zip code and category when I search so that I can only see places related to my choices
-* As <a user> I want to <be able to see a list of other users that have joined the event>
-* As < a user > I want to <be able to remove people from my event>
+* As a user, I want to be able to see a list of other users that have joined the event>
+* As a user, I want to be able to remove people from my event
