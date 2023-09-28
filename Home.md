@@ -16,13 +16,13 @@ Users will be able to sign up and manage their user profile. Users can also sear
 
 # Epics
 ## Event
-* As a user, I want to be able to create a new event with an event name. 
+* As a user, I want to be able to create a new event with an event name so that I can share my event.
 * As a user, I want to be able to add a starting time and ending time to my event so that all users know my event time.
 * As a user, I want to be able to add the number of people to my event information so that all users can know the capacity of the event.
 * As a user, I want to be able to add a tag to my event information so that my event is categorized.
 * As a user, I want to be able to add a location to my event information so that all users seeing my event know where my event is.
 * As a user, I want be able to see NYC parks/libraries/museums so that I can be inspired by NYC public places when I don't know where to go.
-* As a user, I want to be able to choose an NYC public place and add it to my event location event information.
+* As a user, I want to be able to choose an NYC public place and add it to my event location event information so that I can know where to have my event.
 * As a user, I want to be able to update fields for the events
 * As a user, I want to be able to delete an event
 * As a user, I want to be able to navigate and view My Events page
