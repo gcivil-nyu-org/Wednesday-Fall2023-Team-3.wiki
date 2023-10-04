@@ -31,3 +31,28 @@ Users will be able to sign up and manage their user profile. Users can also sear
 * As a user, I want to be able to filter the NYC public places through zip code and category when I search so that I can only see places related to my choices
 * As a user, I want to be able to see a list of other users that have joined the event>
 * As a user, I want to be able to remove people from my event
+
+
+
+UML
+
+Create Event 
+![image](https://github.com/gcivil-nyu-org/Wednesday-Fall2023-Team-3/assets/144502280/2bb75d71-e35f-449e-aa6a-4a39cc3da572)
+Delete Event
+![image](https://github.com/gcivil-nyu-org/Wednesday-Fall2023-Team-3/assets/144502280/22a6400f-0200-4406-b16c-5f3841502085)
+Update Event
+![image](https://github.com/gcivil-nyu-org/Wednesday-Fall2023-Team-3/assets/144502280/2cc9d23c-41e7-4f30-954b-23742d929995)
+View Map
+![image](https://github.com/gcivil-nyu-org/Wednesday-Fall2023-Team-3/assets/144502280/45b3f470-a36d-48ad-8b2e-2054a1faa601)
+Search Map
+![image](https://github.com/gcivil-nyu-org/Wednesday-Fall2023-Team-3/assets/144502280/09aaca00-b600-41ae-91a0-af2c9ded5e0d)
+Mark Location
+![image](https://github.com/gcivil-nyu-org/Wednesday-Fall2023-Team-3/assets/144502280/eab0884b-1478-4626-abc6-22aa765825d3)
+Social Interaction
+![image](https://github.com/gcivil-nyu-org/Wednesday-Fall2023-Team-3/assets/144502280/7fdfebfb-7ef3-44f9-8d9a-b0bebe384271)
+Main Feed
+![image](https://github.com/gcivil-nyu-org/Wednesday-Fall2023-Team-3/assets/144502280/838f32cb-8b1f-452a-88ac-4bab12945c11)
+
+
+
+
